@@ -63,10 +63,6 @@ const Login = () => {
                         </p>
                     </div>
                 </div>
-
-                <div className="absolute bottom-10 left-10 text-[10px] font-black uppercase tracking-[0.5em] text-slate-600">
-                    Powered by Antigravity OS
-                </div>
             </div>
 
             {/* Right Side: Login Form */}
